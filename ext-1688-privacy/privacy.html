@@ -29,10 +29,10 @@
 <body>
 <div class="wrap">
   <h1>プライバシーポリシー</h1>
-  <div class="meta">1688・タオバオ 着地原価チェッカー（食パンラボ）／制定日: 2026年11月30日／対象バージョン: 1.0.0（完全無料版）</div>
+  <div class="meta">1688・タオバオ 着地原価チェッカー（食パンラボ）／制定日: 2026年11月30日／対象バージョン: 1.0.0</div>
 
   <div class="box">
-    <p>本拡張機能「1688・タオバオ 着地原価チェッカー」（以下「本拡張機能」）は、中国の仕入先サイト（1688・タオバオ・Tmall）の商品価格から、日本での販売原価（着地原価）を試算するための計算ツールです。本バージョンは完全無料で、計算回数の制限やライセンスキーの登録はありません。本拡張機能は、利用者の個人情報を収集しません。</p>
+    <p>本拡張機能「1688・タオバオ 着地原価チェッカー」（以下「本拡張機能」）は、中国の仕入先サイト（1688・タオバオ・Tmall）の商品価格から、日本での販売原価（着地原価）を試算するための計算ツールです。無料で1日3回まで、Pro ライセンスキーを登録すると回数無制限で利用できます。本拡張機能は、利用者の個人情報を収集しません。</p>
   </div>
 
   <h2>1. 収集しない情報</h2>
@@ -48,14 +48,16 @@
   <table>
     <tr><th>保存内容</th><th>目的</th><th>保存先</th></tr>
     <tr><td>入力した試算条件（単価・数量・送料・関税率・販売価格など）</td><td>次回起動時に同じ条件で再利用するため</td><td>ブラウザ内のみ</td></tr>
+    <tr><td>無料計算の利用回数と日付</td><td>1日あたりの無料回数を管理するため</td><td>ブラウザ内のみ</td></tr>
+    <tr><td>Pro ライセンスキーと最終確認日時</td><td>Pro 機能の有効状態を保持するため</td><td>ブラウザ内のみ</td></tr>
     <tr><td>為替レートのキャッシュ（元→円）</td><td>毎回の通信を減らすため</td><td>ブラウザ内のみ</td></tr>
   </table>
-  <p>このほか、利用回数の記録、ライセンスキー、氏名・連絡先などは保存しません。</p>
 
   <h2>3. 外部との通信</h2>
-  <p>本拡張機能が行う通信は、為替レートの取得の 1 つだけです。</p>
+  <p>本拡張機能が行う通信は、次の 2 つだけです。</p>
   <ul>
     <li><b>為替レートの取得</b>（<code>https://open.er-api.com/v6/latest/CNY</code>）: 中国人民元から日本円への換算レートを取得します。送信するのは通貨コードのみで、利用者や閲覧ページに関する情報は含まれません。</li>
+    <li><b>ライセンスキーの検証</b>（<code>https://api.polar.sh</code>）: 利用者が Pro ライセンスキーを入力して認証を押した場合に限り、そのキーと Organization ID を Polar（決済・ライセンス管理サービス）へ送信します。認証を行わない限り、この通信は発生しません。</li>
   </ul>
   <p>入力した数値・計算結果・閲覧しているページの内容が当方や第三者へ送信されることはありません。</p>
 
@@ -67,14 +69,15 @@
     <tr><th>権限</th><th>用途</th></tr>
     <tr><td><code>storage</code></td><td>上記 2 の情報をブラウザ内に保存するため</td></tr>
     <tr><td><code>detail.1688.com</code> / <code>item.taobao.com</code> / <code>detail.tmall.com</code></td><td>商品ページに試算パネルを表示し、商品名・価格を読み取るため</td></tr>
+    <tr><td><code>api.polar.sh</code></td><td>Pro ライセンスキーの検証のため</td></tr>
     <tr><td><code>open.er-api.com</code></td><td>為替レートの取得のため</td></tr>
   </table>
 
   <h2>6. 第三者提供・販売</h2>
-  <p>取得した情報を第三者へ提供・販売することはありません。前記 3 の為替レート提供元以外にデータを送信しません。</p>
+  <p>取得した情報を第三者へ提供・販売することはありません。前記 3 の通信先（為替レート提供元、Polar）以外にデータを送信しません。</p>
 
   <h2>7. データの削除</h2>
-  <p>本拡張機能をアンインストールすると、ブラウザ内に保存された情報はすべて削除されます。Chrome の設定から拡張機能のデータを削除することもできます。</p>
+  <p>本拡張機能をアンインストールすると、ブラウザ内に保存された情報はすべて削除されます。設定画面の「解除」でライセンス情報を削除することもできます。</p>
 
   <h2>8. 免責</h2>
   <p>本拡張機能の計算結果は、税関が公開する簡易税率等をもとにした参考試算です。実際の通関税額・手数料は税関・代行業者により異なります。本拡張機能の利用により生じた損害について、当方は責任を負いません。</p>
@@ -88,10 +91,10 @@
   <!-- ================= English ================= -->
   <div class="en">
     <h1>Privacy Policy</h1>
-    <div class="meta">1688 / Taobao Landed-Cost Calculator by 食パンラボ (Sikjeonbbang Lab) — Effective: November 30, 2026 / Applies to version 1.0.0 (free edition)</div>
+    <div class="meta">1688 / Taobao Landed-Cost Calculator by 食パンラボ (Sikjeonbbang Lab) — Effective: November 30, 2026 / Applies to version 1.0.0</div>
 
     <div class="box">
-      <p>This extension calculates the landed cost of goods sourced from 1688, Taobao and Tmall for resale in Japan. Version 1.0.0 is completely free: there is no usage limit and no license key. It does not collect personal information.</p>
+      <p>This extension calculates the landed cost of goods sourced from 1688, Taobao and Tmall for resale in Japan. It is free for 3 calculations per day; a Pro license key removes the daily limit. It does not collect personal information.</p>
     </div>
 
     <h2>1. Information we do not collect</h2>
@@ -103,25 +106,26 @@
     </ul>
 
     <h2>2. Data stored locally</h2>
-    <p>Only the following is stored in your browser via <code>chrome.storage.local</code> and never transmitted: your last calculation inputs and a cached CNY→JPY exchange rate. No usage counts, license keys or contact details are stored.</p>
+    <p>Only the following is stored in your browser via <code>chrome.storage.local</code> and never transmitted: your last calculation inputs, the free-calculation count and date, the Pro license key with the time of its last check, and a cached CNY→JPY exchange rate.</p>
 
     <h2>3. Network requests</h2>
     <ul>
       <li><code>https://open.er-api.com/v6/latest/CNY</code> — exchange rate only; no user or page data is sent.</li>
+      <li><code>https://api.polar.sh</code> — only when you press the verify button with a license key: the key and the organization ID are sent to Polar (payment and license management) to check that the license is valid. No verification request is made otherwise.</li>
     </ul>
-    <p>That is the only outbound request. Numbers you enter, results and page contents are never sent to us or to third parties.</p>
+    <p>Numbers you enter, results and page contents are never sent to us or to third parties.</p>
 
     <h2>4. Product pages</h2>
     <p>On 1688, Taobao and Tmall product pages, the extension reads the product name and price displayed on the page only after you open the panel. The values are used locally to prefill the calculator and are neither stored nor transmitted. There is no background crawling.</p>
 
     <h2>5. Permissions</h2>
-    <p><code>storage</code> — save the items above locally. Site access for <code>detail.1688.com</code>, <code>item.taobao.com</code>, <code>detail.tmall.com</code> — show the panel and read the displayed product name/price. <code>open.er-api.com</code> — fetch the exchange rate.</p>
+    <p><code>storage</code> — save the items above locally. Site access for <code>detail.1688.com</code>, <code>item.taobao.com</code>, <code>detail.tmall.com</code> — show the panel and read the displayed product name/price. <code>api.polar.sh</code> — validate the Pro license key. <code>open.er-api.com</code> — fetch the exchange rate.</p>
 
     <h2>6. Sharing</h2>
-    <p>We do not sell or share data with third parties. No data leaves your browser except the exchange-rate request described above.</p>
+    <p>We do not sell or share data with third parties. No data leaves your browser except the exchange-rate request and, when you verify a license key, the license check described above.</p>
 
     <h2>7. Deletion</h2>
-    <p>Uninstalling the extension deletes all locally stored data. You can also clear extension data from Chrome settings.</p>
+    <p>Uninstalling the extension deletes all locally stored data. You can also remove the license with the "解除" (clear) button in the settings page.</p>
 
     <h2>8. Disclaimer</h2>
     <p>Results are reference estimates based on publicly available Japanese customs simplified duty rates. Actual duties and fees vary by customs and by your agent. The extension is provided "as is" without warranty.</p>
