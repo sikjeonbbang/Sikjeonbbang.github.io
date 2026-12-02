@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー — Gmail 送信前チェック</title>
+<style>
+  :root { --ink:#16202e; --muted:#5b6779; --line:#e6eaf1; --blue:#1f5eff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#f6f8fb; color:var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", Meiryo, "Noto Sans JP", sans-serif;
+    font-size:14px; line-height:1.75; -webkit-font-smoothing:antialiased; }
+  .page { max-width: 760px; margin: 0 auto; padding: 32px 20px 72px; }
+  header { display:flex; align-items:center; gap:12px; margin-bottom: 8px; }
+  header img { border-radius: 9px; }
+  h1 { font-size: 21px; margin: 0; }
+  .sub { color: var(--muted); font-size: 12.5px; margin: 0 0 18px; }
+  nav { display:flex; gap:8px; flex-wrap:wrap; margin-bottom: 20px; }
+  nav a { font-size: 12px; padding: 4px 12px; border-radius: 999px; background:#fff; border:1px solid var(--line); color:var(--muted); text-decoration:none; }
+  nav a:hover { border-color:#c9d6f5; color:var(--blue); }
+  section.block { background:#fff; border:1px solid var(--line); border-radius:12px; padding: 22px 24px; margin-bottom: 14px; }
+  h2 { font-size: 15px; margin: 0 0 10px; }
+  h3 { font-size: 13px; margin: 18px 0 4px; color: var(--ink); }
+  p, li { font-size: 13px; color: #36435a; }
+  ul { margin: 4px 0 0; padding-left: 20px; }
+  .lead { font-size: 13px; color: var(--ink); background:#f2f6ff; border:1px solid #dbe4ff; border-radius:10px; padding: 12px 14px; margin: 0 0 12px; }
+  .meta { font-size: 11.5px; color: var(--muted); margin-top: 18px; }
+  code { background:#f2f4f8; padding: 1px 5px; border-radius: 4px; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <img src="icons/icon48.png" width="34" height="34" alt="">
+    <div>
+      <h1>プライバシーポリシー</h1>
+      <p class="sub">Gmail 送信前チェック ・ 食パンラボ</p>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#ja">日本語</a><a href="#en">English</a><a href="#de">Deutsch</a><a href="#fr">Français</a>
+  </nav>
+
+  <!-- ===== 日本語 ===== -->
+  <section class="block" id="ja" lang="ja">
+    <h2>日本語</h2>
+    <p class="lead">本拡張機能は、Gmail の作成画面の内容を<strong>端末の中だけで</strong>読み取り、送信前の確認を行います。メールの本文・宛先・添付ファイルを外部のサーバーに送信することはありません。</p>
+
+    <h3>1. 取り扱う情報</h3>
+    <ul>
+      <li>Gmail の作成画面に表示されている<strong>宛先（To / Cc / Bcc）、件名、本文、添付ファイルの有無</strong>を、判定のためにその場で読み取ります。読み取った内容は保存せず、外部にも送りません。</li>
+      <li>設定（自社ドメイン、チェック項目、注意リスト、キーワード、チェックリスト、表示言語）と、防いだ回数のカウントを <code>chrome.storage.local</code> に保存します。これはお使いの端末内だけの保存です（ブラウザの同期には送られません）。</li>
+      <li>ライセンスキーを認証したときだけ、入力したキーと Organization ID を Polar（<code>api.polar.sh</code>）に送信します。メールの内容は含まれません。</li>
+    </ul>
+
+    <h3>2. 収集しない情報</h3>
+    <ul>
+      <li>氏名・住所・電話番号・メールアドレスなどの個人情報</li>
+      <li>メールの本文・宛先・添付ファイルの中身</li>
+      <li>閲覧履歴、Cookie、他のタブの内容、位置情報</li>
+      <li>利用状況の分析データ（アクセス解析は一切ありません）</li>
+    </ul>
+
+    <h3>3. 通信</h3>
+    <p>行う通信は、ライセンスキーを認証したときの Polar への 1 件だけです。認証を行わない限り、本拡張機能は一切の通信を行いません。</p>
+
+    <h3>4. 権限</h3>
+    <ul>
+      <li><code>storage</code>: 設定とカウントを端末内に保存するため</li>
+      <li><code>https://mail.google.com/*</code>: Gmail の作成画面で送信前チェックを行うため（読み取りのみ）</li>
+      <li><code>https://api.polar.sh/*</code>: ライセンスキーの有効性を確認するため</li>
+    </ul>
+    <p>タブ・閲覧履歴・Cookie・カメラ・マイク・位置情報の権限は要求していません。リモートコードの読み込みも行いません。</p>
+
+    <h3>5. データの削除</h3>
+    <p>本拡張機能を削除すると、<code>chrome.storage.local</code> に保存された設定とカウントはブラウザから削除されます。設定画面の「カウントをリセット」でカウントだけを消すこともできます。</p>
+
+    <h3>6. お問い合わせ</h3>
+    <p>Chrome ウェブストアの「サポート」タブからご連絡ください。</p>
+    <p class="meta">制定日: 2026年12月2日 ／ 改定日: 2026年12月2日</p>
+  </section>
+
+  <!-- ===== English ===== -->
+  <section class="block" id="en" lang="en">
+    <h2>English</h2>
+    <p class="lead">This extension reads the content of the Gmail compose window <strong>locally on your device only</strong>, to double-check a message before it is sent. Message bodies, recipients and attachments are never sent to any server.</p>
+
+    <h3>1. What is processed</h3>
+    <ul>
+      <li>The <strong>recipients (To / Cc / Bcc), subject, body and whether a file is attached</strong> are read on the spot for the check. They are not stored and not transmitted.</li>
+      <li>Your settings (own domains, checks, watch list, keywords, checklist, language) and the number of sends stopped are stored in <code>chrome.storage.local</code>, on this device only. They are not sent to browser sync.</li>
+      <li>When you activate a license key, that key and the Organization ID are sent to Polar (<code>api.polar.sh</code>). No message content is included.</li>
+    </ul>
+
+    <h3>2. What is not collected</h3>
+    <ul>
+      <li>Personal data such as name, address, phone number or email address</li>
+      <li>Message bodies, recipients or the content of attachments</li>
+      <li>Browsing history, cookies, other tabs, location</li>
+      <li>Analytics or usage tracking of any kind</li>
+    </ul>
+
+    <h3>3. Network</h3>
+    <p>The only request is the license validation at Polar, and only when you activate a key. Without activation, the extension makes no network request at all.</p>
+
+    <h3>4. Permissions</h3>
+    <ul>
+      <li><code>storage</code>: to keep settings and counters on this device</li>
+      <li><code>https://mail.google.com/*</code>: to check a message before sending in Gmail (read only)</li>
+      <li><code>https://api.polar.sh/*</code>: to validate a license key</li>
+    </ul>
+    <p>No tabs, history, cookies, camera, microphone or location permission is requested, and no remote code is loaded.</p>
+
+    <h3>5. Deleting your data</h3>
+    <p>Uninstalling the extension removes its <code>chrome.storage.local</code> data. “Reset counters” in Settings clears only the counters.</p>
+
+    <h3>6. Contact</h3>
+    <p>Please use the “Support” tab of the Chrome Web Store.</p>
+    <p class="meta">Effective: 2 December 2026 · Last updated: 2 December 2026</p>
+  </section>
+
+  <!-- ===== Deutsch ===== -->
+  <section class="block" id="de" lang="de">
+    <h2>Deutsch</h2>
+    <p class="lead">Diese Erweiterung liest den Inhalt des Gmail-Schreibfensters <strong>ausschließlich lokal auf Ihrem Gerät</strong>, um eine Mail vor dem Senden zu prüfen. Text, Empfänger und Anhänge werden an keinen Server übertragen.</p>
+
+    <h3>1. Verarbeitete Daten</h3>
+    <ul>
+      <li><strong>Empfänger (An / Cc / Bcc), Betreff, Text und ob eine Datei angehängt ist</strong> werden für die Prüfung direkt gelesen. Sie werden weder gespeichert noch übertragen.</li>
+      <li>Einstellungen (eigene Domains, Prüfungen, Beobachtungsliste, Stichwörter, Checkliste, Sprache) und die Zahl der gestoppten Sendungen liegen in <code>chrome.storage.local</code>, nur auf diesem Gerät, ohne Browser-Synchronisierung.</li>
+      <li>Bei der Aktivierung eines Lizenzschlüssels werden Schlüssel und Organization ID an Polar (<code>api.polar.sh</code>) gesendet. Mailinhalte sind nicht enthalten.</li>
+    </ul>
+
+    <h3>2. Nicht erhoben</h3>
+    <ul>
+      <li>Personenbezogene Daten wie Name, Anschrift, Telefonnummer oder E-Mail-Adresse</li>
+      <li>Mailtexte, Empfänger oder Inhalte von Anhängen</li>
+      <li>Verlauf, Cookies, andere Tabs, Standort</li>
+      <li>Nutzungsanalyse jeglicher Art</li>
+    </ul>
+
+    <h3>3. Netzwerk</h3>
+    <p>Die einzige Anfrage ist die Lizenzprüfung bei Polar, und nur bei der Aktivierung. Ohne Aktivierung finden keine Netzwerkanfragen statt.</p>
+
+    <h3>4. Berechtigungen</h3>
+    <ul>
+      <li><code>storage</code>: Einstellungen und Zähler lokal speichern</li>
+      <li><code>https://mail.google.com/*</code>: Prüfung vor dem Senden in Gmail (nur Lesen)</li>
+      <li><code>https://api.polar.sh/*</code>: Lizenzschlüssel prüfen</li>
+    </ul>
+    <p>Keine Berechtigung für Tabs, Verlauf, Cookies, Kamera, Mikrofon oder Standort; kein Remote-Code.</p>
+
+    <h3>5. Löschen</h3>
+    <p>Mit dem Entfernen der Erweiterung werden die <code>chrome.storage.local</code>-Daten gelöscht. „Zähler zurücksetzen“ löscht nur die Zähler.</p>
+
+    <h3>6. Kontakt</h3>
+    <p>Bitte über den Tab „Support“ im Chrome Web Store.</p>
+    <p class="meta">Stand: 2. Dezember 2026</p>
+  </section>
+
+  <!-- ===== Français ===== -->
+  <section class="block" id="fr" lang="fr">
+    <h2>Français</h2>
+    <p class="lead">Cette extension lit le contenu de la fenêtre de rédaction Gmail <strong>uniquement en local sur votre appareil</strong>, pour vérifier un message avant l’envoi. Le texte, les destinataires et les pièces jointes ne sont jamais transmis à un serveur.</p>
+
+    <h3>1. Données traitées</h3>
+    <ul>
+      <li><strong>Destinataires (À / Cc / Cci), objet, texte et présence d’une pièce jointe</strong> sont lus sur place pour la vérification. Ils ne sont ni enregistrés ni transmis.</li>
+      <li>Les réglages (domaines, vérifications, liste de surveillance, mots-clés, liste de contrôle, langue) et le nombre d’envois évités sont stockés dans <code>chrome.storage.local</code>, sur cet appareil seulement, sans synchronisation navigateur.</li>
+      <li>Lors de l’activation d’une clé de licence, la clé et l’Organization ID sont envoyés à Polar (<code>api.polar.sh</code>). Aucun contenu de mail n’est inclus.</li>
+    </ul>
+
+    <h3>2. Données non collectées</h3>
+    <ul>
+      <li>Données personnelles : nom, adresse, téléphone, adresse e-mail</li>
+      <li>Corps des messages, destinataires, contenu des pièces jointes</li>
+      <li>Historique, cookies, autres onglets, localisation</li>
+      <li>Aucune analyse d’usage</li>
+    </ul>
+
+    <h3>3. Réseau</h3>
+    <p>La seule requête est la vérification de licence chez Polar, et uniquement lors de l’activation. Sans activation, aucune requête réseau n’est effectuée.</p>
+
+    <h3>4. Autorisations</h3>
+    <ul>
+      <li><code>storage</code> : conserver réglages et compteurs localement</li>
+      <li><code>https://mail.google.com/*</code> : vérifier avant l’envoi dans Gmail (lecture seule)</li>
+      <li><code>https://api.polar.sh/*</code> : valider une clé de licence</li>
+    </ul>
+    <p>Aucune autorisation pour les onglets, l’historique, les cookies, la caméra, le micro ou la position ; aucun code distant.</p>
+
+    <h3>5. Suppression</h3>
+    <p>La désinstallation supprime les données <code>chrome.storage.local</code>. « Réinitialiser les compteurs » ne supprime que les compteurs.</p>
+
+    <h3>6. Contact</h3>
+    <p>Via l’onglet « Support » du Chrome Web Store.</p>
+    <p class="meta">En vigueur : 2 décembre 2026</p>
+  </section>
+</div>
+</body>
+</html>

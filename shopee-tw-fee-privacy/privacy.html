@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隱私權政策 — 蝦皮賣家 費用・損益試算器</title>
+<style>
+  body { margin:0; background:#f4f6f8; color:#101c22;
+    font:15px/1.75 system-ui,-apple-system,"PingFang TC","Microsoft JhengHei","Noto Sans TC","WenQuanYi Zen Hei",sans-serif; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 22px; margin: 0 0 6px; }
+  .meta { color:#62727c; font-size:13px; margin-bottom: 24px; }
+  h2 { font-size: 16px; margin: 26px 0 8px; }
+  p, li { font-size: 14px; }
+  .box { background:#fff; border:1px solid #e2e8ec; border-radius:12px; padding:18px 20px; }
+  table { width:100%; border-collapse: collapse; margin: 8px 0; }
+  th, td { text-align:left; font-size:13px; padding:6px 8px; border-bottom:1px solid #eef2f5; vertical-align: top; }
+  th { color:#62727c; font-weight:600; }
+  code { background:#eef2f5; padding:1px 4px; border-radius:4px; font-size:12.5px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>隱私權政策</h1>
+  <div class="meta">蝦皮賣家 費用・損益試算器（Chrome 擴充功能）／最後更新：2026-12-02</div>
+
+  <div class="box">
+    <p><strong>一句話：</strong>這個擴充功能不收集、不傳送任何個人資料。所有輸入與計算都在你的瀏覽器內完成；唯一的外部連線是你主動輸入 Pro 授權碼時的驗證。</p>
+
+    <h2>1. 收集的資料</h2>
+    <p>本擴充功能<strong>不收集</strong>任何個人資料，包括姓名、電子郵件、電話、位置、瀏覽紀錄、Cookie、健康、財務或通訊內容。</p>
+
+    <h2>2. 本機儲存</h2>
+    <p>下列資料只儲存在你裝置上的 <code>chrome.storage.local</code>，不會上傳到我們的伺服器（我們也沒有伺服器）：</p>
+    <table>
+      <tr><th>資料</th><th>用途</th></tr>
+      <tr><td>你輸入的售價、成本、方案設定</td><td>下次開啟時沿用</td></tr>
+      <tr><td>儲存的範本（名稱與設定）</td><td>快速套用常用組合</td></tr>
+      <tr><td>每日免費試算次數</td><td>計算免費額度</td></tr>
+      <tr><td>Pro 授權碼與最後驗證時間</td><td>保持 Pro 狀態</td></tr>
+    </table>
+    <p>你可以隨時在「設定」頁按「清除所有本機資料」一次刪除。</p>
+
+    <h2>3. 外部連線</h2>
+    <table>
+      <tr><th>連線對象</th><th>時機</th><th>傳送的內容</th></tr>
+      <tr><td><code>api.polar.sh</code>（Polar 授權驗證）</td><td>只在你輸入授權碼並按下「驗證」時</td><td>授權碼、Organization ID</td></tr>
+    </table>
+    <p>除此之外沒有任何網路請求：沒有分析工具、沒有廣告、沒有遠端程式碼，也不會讀取任何網頁內容。本擴充功能沒有在蝦皮或其他網站上執行內容腳本。</p>
+
+    <h2>4. 資料分享與販售</h2>
+    <p>我們不販售、不出租、不分享任何資料給第三方。上述授權驗證由 Polar（Polar Software Inc.）處理，其隱私政策適用於該次驗證。</p>
+
+    <h2>5. 權限說明</h2>
+    <ul>
+      <li><code>storage</code>：儲存上述本機資料。</li>
+      <li><code>https://api.polar.sh/*</code>：僅用於 Pro 授權碼驗證。</li>
+    </ul>
+
+    <h2>6. 兒童</h2>
+    <p>本工具為賣家營業試算用途，不針對 13 歲以下兒童，也不收集其資料。</p>
+
+    <h2>7. 變更</h2>
+    <p>政策若有變更，會更新本頁與擴充功能版本說明。</p>
+
+    <h2>8. 聯絡</h2>
+    <p>發行者：食パンラボ（個人開發者）。聯絡方式請使用 Chrome 線上應用程式商店的「支援」頁面。</p>
+
+    <hr style="border:0;border-top:1px solid #e2e8ec;margin:26px 0">
+
+    <h2>English summary</h2>
+    <p>This extension collects no personal data. All inputs, saved templates, the daily free counter and the Pro licence state stay in <code>chrome.storage.local</code> on your device. The only network request is a licence-key validation to <code>api.polar.sh</code>, sent only when you submit a licence key (the key and the organisation ID are transmitted to Polar). There are no analytics, no ads, no remote code, and no content scripts on Shopee or any other site. You can erase all local data from the Settings page.</p>
+  </div>
+</div>
+</body>
+</html>
