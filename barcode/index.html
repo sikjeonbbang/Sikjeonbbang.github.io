@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>바코드 라벨 도구 — 상품·도서·자산 라벨을 실척 PDF로</title>
+<meta name="description" content="한국 소상공인·동네 미니도서관용 무료 바코드 라벨 도구. 문서 모드(PC)에서 EAN-13·UPC-A·ITF-14·Code128·정적 QR 라벨을 실척 PDF로 인쇄하고, 웹앱 모드(폰)에서 스캔·대출·재고를 기록합니다. 가입·서버 없이 브라우저에서 동작합니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f766e'/%3E%3Cg fill='%23fff'%3E%3Crect x='12' y='16' width='4' height='32'/%3E%3Crect x='19' y='16' width='2' height='32'/%3E%3Crect x='24' y='16' width='6' height='32'/%3E%3Crect x='33' y='16' width='2' height='32'/%3E%3Crect x='38' y='16' width='4' height='32'/%3E%3Crect x='45' y='16' width='7' height='32'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="theme-color" content="#0f766e">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12"/><g><rect x="12" y="16" width="4" height="32"/><rect x="19" y="16" width="2" height="32"/><rect x="24" y="16" width="6" height="32"/><rect x="33" y="16" width="2" height="32"/><rect x="38" y="16" width="4" height="32"/><rect x="45" y="16" width="7" height="32"/></g></svg>
+      <span>바코드 라벨 도구</span>
+    </a>
+    <div class="mode-switch" id="modeSwitch" role="tablist" aria-label="작업 모드">
+      <a href="#/builder" data-mode="doc" role="tab"><span class="m-dot"></span>라벨 만들기<em>PC 문서</em></a>
+      <a href="#/scan" data-mode="app" role="tab"><span class="m-dot"></span>스캔·기록<em>폰 웹앱</em></a>
+    </div>
+    <nav class="nav" id="nav" aria-label="모드별 메뉴"></nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="app" class="app"></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p><strong>면책</strong> — 이 도구는 바코드 이미지·라벨 PDF를 만들어 주는 무료 도구이며, GS1 유통표준코드(GTIN) 발급 대행이나 규격 준수 보증이 아닙니다. 인쇄 전 반드시 100% 배율로 출력해 자로 크기를 재고, 인쇄한 라벨을 실제 스캐너로 읽어 확인하세요. 상품에 붙이는 유통바코드는 GS1 Korea(대한상공회의소 유통물류진흥원)에서 정식으로 발급받은 번호를 사용해야 합니다.</p>
+    <p class="muted">A-one(에이원)은 아사히/히사고의 라벨 브랜드이며, 이 도구는 해당 회사와 제휴·보증 관계가 없습니다. 제품명과 규격은 호환 라벨지를 고르기 위한 목적으로만 표기합니다. 모든 처리는 사용자의 브라우저 안에서만 이루어지고, 입력한 값은 서버로 전송되지 않습니다.</p>
+  </div>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="vendor/bwip-js-min.js" defer></script>
+<script src="assets/js/util.js" defer></script>
+<script src="assets/js/store.js" defer></script>
+<script src="assets/js/barcode.js" defer></script>
+<script src="assets/js/labels.js" defer></script>
+<script src="assets/js/scan.js" defer></script>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

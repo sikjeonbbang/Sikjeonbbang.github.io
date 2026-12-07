@@ -1,0 +1,35 @@
+{
+  "name": "바코드 라벨 도구 — 상품·도서·자산 라벨",
+  "short_name": "바코드 라벨",
+  "description": "EAN-13·UPC-A·ITF-14·Code128·QR 바코드를 만들고 A4 라벨지에 실척 PDF로 인쇄하는 무료 도구. 가입·서버 없이 브라우저에서 동작합니다.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./index.html#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7f9fb",
+  "theme_color": "#0f766e",
+  "categories": ["productivity", "utilities", "business"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "스캔 확인",
+      "short_name": "스캔",
+      "description": "인쇄한 라벨을 카메라·사진으로 확인",
+      "url": "./index.html#/scan",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "라벨 빌더",
+      "short_name": "빌더",
+      "description": "값을 넣고 라벨을 만들어 인쇄",
+      "url": "./index.html#/builder",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
