@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>서류안심 개인정보처리방침 — 식전빵</title>
+<meta name="description" content="서류안심(SafeDoc) 개인정보처리방침 — 신분증·통장 사본의 민감정보를 가리고 워터마크·PDF 비밀번호를 넣어 제출하는 앱. 모든 처리는 기기 안에서.">
+<link rel="canonical" href="https://sikjeonbbang.github.io/safedoc/privacy.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="식전빵 (Sikjeonbbang)">
+<meta property="og:title" content="서류안심 개인정보처리방침 — 식전빵">
+<meta property="og:description" content="서류안심(SafeDoc) 개인정보처리방침 — 신분증·통장 사본의 민감정보를 가리고 워터마크·PDF 비밀번호를 넣어 제출하는 앱. 모든 처리는 기기 안에서.">
+<meta property="og:url" content="https://sikjeonbbang.github.io/safedoc/privacy.html">
+<meta name="theme-color" content="#FBF8F4">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="shell top-in">
+    <a class="brand" href="/">
+      <span class="mark">식</span>
+      <span class="brand-text"><strong>식전빵</strong><span>Sikjeonbbang Apps</span></span>
+    </a>
+    <nav>
+      <a href="/#apps">앱</a>
+      <a href="/#principles">원칙</a>
+      <a href="/#contact">문의</a>
+    </nav>
+  </div>
+</header>
+<main class="shell doc-wrap">
+  <nav class="crumb"><a href="/">식전빵</a><span>/</span><a href="/safedoc/">서류안심</a><span>/</span>개인정보처리방침</nav>
+  <article class="doc">
+    <p class="brand">SafeDoc · Privacy Policy</p>
+    <h1>개인정보처리방침 · Privacy Policy · プライバシーポリシー</h1>
+    <p class="meta">앱 버전 1.0.0 · 시행일 2026-12-17</p>
+
+<section id="ko">
+<h2>한국어</h2>
+<p>서류안심(이하 “앱”)은 신분증·통장 사본·증명서 같은 서류 사진에서 민감한 부분을 가리고, 워터마크와 사본 번호를 넣어 PDF·JPG로 내보내며, PDF에 비밀번호를 걸고, 자주 쓰는 서류를 잠금 금고에 보관하는 앱입니다. 앱은 서버도 계정도 로그인도 없으며, 사용자가 찍거나 고른 서류와 입력한 내용을 기기 밖으로 보내지 않습니다.</p>
+<h3>1. 앱이 기기에 저장하는 정보</h3>
+<ul>
+<li>사용자가 찍거나 고른 사진·PDF 파일과, 그 위에 지정한 가리기 영역·워터마크·사본 번호·서명·도장</li>
+<li>금고에 보관한 서류 사본(암호화)과 이름·종류·만료일</li>
+<li>내보내기 기록: 일시, 사용자가 입력한 받는 사람(제출처), 파일 이름·페이지 수, 워터마크 문구, 사본 번호, 비밀번호 보호 여부</li>
+<li>앱 설정: 언어, 화면 캡처 차단, 내보낸 뒤 원본 사진 삭제, 24시간 뒤 임시 파일 삭제, 지문 잠금 사용 여부</li>
+</ul>
+<p>이 정보는 이 기기의 앱 전용 저장소(<code>/data/data/com.sikjeonbbang.safedoc/</code>)에만 저장됩니다. 계정·클라우드 동기화는 없으며, Android 백업(클라우드 백업·기기 이전)에서 제외되어 있습니다.</p>
+<p>금고에 넣은 서류는 기기 안에서 AES-GCM으로 암호화됩니다. 암호 키는 사용자가 정한 PIN에서 끌어낸 키로 한 번 더 감싸 보관하고, 지문 잠금을 켜면 Android Keystore의 생체인증 키로 다시 감쌉니다. PIN을 모르면 금고 파일을 꺼내도 열 수 없습니다.</p>
+<h3>2. 기기 밖으로 나가는 정보</h3>
+<ul>
+<li>사용자가 찍거나 고른 사진·PDF, 가린 내용, 서명·도장, 금고의 서류는 서버로 업로드되지 않습니다. 자체 분석 도구나 오류 수집 도구도 사용하지 않습니다.</li>
+<li>글자 인식(OCR)은 앱에 들어 있는 Google ML Kit 온디바이스 인식 모델로 기기 안에서 처리하며, 사진이나 인식 결과를 Google 서버로 보내지 않습니다.</li>
+<li>PDF·JPG는 사용자가 저장 또는 공유를 누르고 보낼 앱(메일·메신저·클라우드)을 고를 때만 기기 밖으로 나갑니다. 내보낸 PDF는 가린 영역을 포함해 페이지를 이미지로 평탄화하므로, 내보낸 파일에서 가린 부분을 되돌릴 수 없습니다.</li>
+<li>네트워크를 쓰는 곳은 Google AdMob 광고뿐입니다. AdMob은 광고 제공을 위해 기기 광고 ID, IP 주소 기반의 대략적 위치, 광고 상호작용 정보를 처리할 수 있습니다(Google 개인정보처리방침 적용).</li>
+</ul>
+<h3>3. 광고</h3>
+<p>홈·내 문서 금고·제출 기록 화면 하단에 배너 광고가 표시되고, PDF·JPG 내보내기가 끝난 직후 전면 광고가 최대 2분에 1회 표시됩니다. 서류를 가리거나 편집하는 화면에는 광고가 없습니다. 보상형 광고와 인앱 결제는 없으며, 모든 기능을 무료로 쓸 수 있습니다.</p>
+<h3>4. 권한</h3>
+<ul>
+<li>카메라: 서류를 촬영할 때 기기의 카메라 앱을 열기 위해 사용합니다. 촬영한 사진은 앱의 임시 저장소에 저장됩니다.</li>
+<li>사진·문서 선택: 기기의 시스템 문서 선택자를 사용하며, 앱이 저장소 권한을 따로 요청하지 않습니다.</li>
+<li>알림: 금고에 보관한 서류의 만료일(30일 전·당일)을 알려 주는 로컬 알림에만 사용합니다.</li>
+<li>생체인증: 금고 잠금 해제의 보조 수단(지문 등)으로만 사용합니다. 기본 잠금 해제는 PIN입니다.</li>
+<li>인터넷·네트워크 상태: 광고 표시에만 사용합니다.</li>
+<li>기기 다시 시작: 재부팅 뒤 만료일 확인·임시 파일 삭제 예약을 다시 잡는 데만 사용합니다.</li>
+</ul>
+<h3>5. 보관과 삭제</h3>
+<ul>
+<li>카메라로 찍거나 편집 중 만든 임시 파일은 앱의 캐시 저장소에 두며, 기본 설정(자동 삭제 켜짐)에서 24시간이 지나면 지워집니다.</li>
+<li>설정에서 ‘내보낸 후 원본 사진 삭제’를 켜면, 이 앱이 카메라로 찍은 사진을 내보낸 직후 기기 갤러리에서 삭제합니다(기본은 꺼짐).</li>
+<li>금고의 서류와 제출 기록은 앱 안에서 지울 수 있습니다. 앱을 삭제하면 기기 안의 모든 데이터(금고 포함)가 함께 삭제됩니다.</li>
+<li>사용자가 저장·공유한 PDF·JPG 파일은 사용자가 관리하며, 보낸 앱이나 서비스의 삭제 정책을 따릅니다.</li>
+</ul>
+<h3>6. 아동의 개인정보</h3>
+<p>앱은 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+<h3>7. 알아 두실 점</h3>
+<p>앱은 서류 제출을 돕는 도구이며, 받는 기관이 제출을 승인한다거나 가린 내용이 어떤 방식으로도 확인되지 않는다는 것을 보장하지 않습니다. 내보내기 전에 미리보기로 가린 부분과 워터마크를 확인해 주세요.</p>
+<h3>8. 방침 변경과 문의</h3>
+<p>이 방침이 바뀌면 이 페이지에 새 시행일과 함께 올립니다. 개인정보 관련 문의: <a href="mailto:gjvndtjs88@gmail.com">gjvndtjs88@gmail.com</a></p>
+</section>
+<section id="en">
+<h2>English</h2>
+<p>SafeDoc (the “app”) redacts sensitive parts of document photos such as ID cards, bankbook copies and certificates, adds a watermark and copy number, exports PDF or JPG, locks PDFs with a password, and keeps frequently used documents in a locked vault. The app has no server, no account and no sign-in, and it does not send the documents you take or pick, or what you enter, off the device.</p>
+<h3>1. What the app stores on the device</h3>
+<ul>
+<li>Photos and PDF files you take or pick, and the redaction areas, watermark, copy number, signature and stamp you place on them</li>
+<li>Encrypted document copies kept in the vault, with their name, type and expiry date</li>
+<li>Export history: date and time, the recipient you typed, file name and page count, watermark text, copy number, and whether the file is password-protected</li>
+<li>App settings: language, screen-capture blocking, delete original photos after export, delete temporary files after 24 hours, fingerprint unlock</li>
+</ul>
+<p>Everything stays in the app’s private storage on this device (<code>/data/data/com.sikjeonbbang.safedoc/</code>). There is no account and no cloud sync, and the app is excluded from Android backup (cloud backup and device transfer).</p>
+<p>Documents in the vault are encrypted on the device with AES-GCM. The encryption key is wrapped with a key derived from your PIN, and, if fingerprint unlock is on, wrapped again with a biometric key in the Android Keystore. Without the PIN, the vault files cannot be opened even if they are copied off the device.</p>
+<h3>2. What leaves the device</h3>
+<ul>
+<li>Photos, PDFs, redacted areas, signatures, stamps and vault documents are never uploaded. No analytics or crash-reporting SDK is used.</li>
+<li>Text recognition (OCR) runs on the device using the Google ML Kit on-device models bundled in the app; photos and recognition results are not sent to Google servers.</li>
+<li>A PDF or JPG leaves the device only when you tap save or share and choose an app (mail, messenger, cloud). Exported PDF pages are flattened to images including the redacted areas, so the hidden parts cannot be restored from the exported file.</li>
+<li>The only network use is Google AdMob. AdMob may process a device advertising ID, approximate location derived from the IP address, and ad interactions to serve ads (Google’s privacy policy applies).</li>
+</ul>
+<h3>3. Ads</h3>
+<p>A banner appears at the bottom of the home, vault and submission-history screens, and a full-screen ad appears just after a PDF or JPG export, at most once every two minutes. The redaction and editing screens have no ads. There are no rewarded ads and no in-app purchases; every feature is free.</p>
+<h3>4. Permissions</h3>
+<ul>
+<li>Camera: used to open the device camera app when photographing a document. The captured photo is stored in the app’s temporary storage.</li>
+<li>Photo and document picking: uses the system document picker; the app does not ask for storage permissions.</li>
+<li>Notifications: used only for local reminders of vault document expiry dates (30 days before and on the day).</li>
+<li>Biometrics: used only as an optional second way to unlock the vault. The primary unlock is the PIN.</li>
+<li>Internet and network state: used only to show ads.</li>
+<li>Run at startup: used only to reschedule the expiry check and temporary-file cleanup after a reboot.</li>
+</ul>
+<h3>5. Retention and deletion</h3>
+<ul>
+<li>Temporary files from the camera and editing are kept in the app cache and deleted after 24 hours with the default setting (auto-delete on).</li>
+<li>If you turn on “delete original photos after export,” photos taken with the app’s camera are removed from the device gallery right after export (off by default).</li>
+<li>Vault documents and submission history can be deleted inside the app. Uninstalling the app removes all data on the device, including the vault.</li>
+<li>PDF and JPG files you save or share are yours to manage and follow the deletion policy of the app or service you sent them to.</li>
+</ul>
+<h3>6. Children</h3>
+<p>The app is not directed to children under 13 and does not knowingly collect data about children.</p>
+<h3>7. Things to know</h3>
+<p>The app is a tool to help you prepare documents. It does not guarantee that a receiving organization will accept your submission or that redacted content can never be revealed in any way. Check the preview for the redacted areas and watermark before exporting.</p>
+<h3>8. Changes and contact</h3>
+<p>If this policy changes, the new effective date will be posted on this page. Privacy questions: <a href="mailto:gjvndtjs88@gmail.com">gjvndtjs88@gmail.com</a></p>
+</section>
+<section id="ja">
+<h2>日本語</h2>
+<p>書類安心(以下「本アプリ」)は、身分証・通帳の写し・証明書などの書類の写真からセンシティブな部分を黒塗りし、透かしと副本番号を入れてPDF・JPGとして書き出し、PDFにパスワードをかけ、よく使う書類をロック付きの保管庫にしまうアプリです。サーバーもアカウントもログインもなく、撮影・選択した書類や入力した内容を端末の外に送信しません。</p>
+<h3>1. 端末内に保存する情報</h3>
+<ul>
+<li>撮影または選択した写真・PDFファイルと、その上に指定した隠す範囲・透かし・副本番号・署名・印鑑</li>
+<li>保管庫に保存した書類の写し(暗号化)と名前・種類・有効期限</li>
+<li>書き出し履歴: 日時、入力した宛先(提出先)、ファイル名・ページ数、透かしの文言、副本番号、パスワード保護の有無</li>
+<li>アプリ設定: 言語、画面キャプチャのブロック、書き出し後の元写真削除、24時間後の一時ファイル削除、指紋ロックの使用</li>
+</ul>
+<p>これらは端末内のアプリ専用領域(<code>/data/data/com.sikjeonbbang.safedoc/</code>)にだけ保存されます。アカウントもクラウド同期もなく、Androidのバックアップ(クラウドバックアップ・端末移行)の対象外です。</p>
+<p>保管庫の書類は端末内でAES-GCMにより暗号化されます。暗号鍵は利用者が決めたPINから導いた鍵でさらに包んで保存し、指紋ロックをオンにするとAndroid Keystoreの生体認証キーでもう一度包みます。PINがなければ、保管庫のファイルを取り出しても開けません。</p>
+<h3>2. 端末の外に出る情報</h3>
+<ul>
+<li>撮影・選択した写真・PDF、隠した内容、署名・印鑑、保管庫の書類はアップロードされません。独自の解析ツールやクラッシュ収集ツールも使用しません。</li>
+<li>文字認識(OCR)はアプリに内蔵されたGoogle ML Kitのオンデバイス認識モデルで端末内で処理し、写真や認識結果をGoogleのサーバーに送信しません。</li>
+<li>PDF・JPGは、保存または共有を押して送信先アプリ(メール・メッセンジャー・クラウド)を選んだときだけ端末の外に出ます。書き出したPDFは隠した範囲を含めてページを画像に平坦化するため、書き出したファイルから隠した部分を元に戻すことはできません。</li>
+<li>通信を使うのはGoogle AdMobの広告だけです。AdMobは広告配信のため、端末の広告ID、IPアドレスに基づくおおよその位置、広告の操作情報を処理することがあります(Googleのプライバシーポリシーが適用されます)。</li>
+</ul>
+<h3>3. 広告</h3>
+<p>ホーム・書類保管庫・提出履歴画面の下部にバナー広告が表示され、PDF・JPGの書き出し直後に全画面広告が最大2分に1回表示されます。書類を隠す・編集する画面には広告がありません。リワード広告とアプリ内課金はなく、すべての機能を無料で使えます。</p>
+<h3>4. 権限</h3>
+<ul>
+<li>カメラ: 書類を撮影するときに端末のカメラアプリを開くために使います。撮影した写真はアプリの一時領域に保存されます。</li>
+<li>写真・文書の選択: 端末のシステム文書ピッカーを使い、本アプリがストレージ権限を求めることはありません。</li>
+<li>通知: 保管庫の書類の有効期限(30日前・当日)を知らせるローカル通知にのみ使います。</li>
+<li>生体認証: 保管庫のロック解除の補助手段(指紋など)としてのみ使います。通常のロック解除はPINです。</li>
+<li>インターネット・ネットワーク状態: 広告表示のみに使用します。</li>
+<li>端末の再起動: 再起動後に有効期限の確認と一時ファイル削除の予約を組み直すためだけに使用します。</li>
+</ul>
+<h3>5. 保管と削除</h3>
+<ul>
+<li>カメラ撮影や編集で作られた一時ファイルはアプリのキャッシュ領域に置き、既定の設定(自動削除オン)では24時間後に削除されます。</li>
+<li>設定で「書き出し後に元の写真を削除」をオンにすると、本アプリのカメラで撮った写真を書き出し直後に端末のギャラリーから削除します(既定はオフ)。</li>
+<li>保管庫の書類と提出履歴はアプリ内で削除できます。アプリを削除すると、端末内のすべてのデータ(保管庫を含む)が削除されます。</li>
+<li>利用者が保存・共有したPDF・JPGファイルは利用者が管理し、送ったアプリやサービスの削除ポリシーに従います。</li>
+</ul>
+<h3>6. 子どもの個人情報</h3>
+<p>本アプリは13歳未満の子どもを対象としておらず、子どもの個人情報を意図的に収集しません。</p>
+<h3>7. ご注意</h3>
+<p>本アプリは書類の提出を助ける道具であり、提出先が受理することを保証するものではなく、隠した内容がどのような方法でも確認されないことを保証するものでもありません。書き出す前にプレビューで隠した部分と透かしをご確認ください。</p>
+<h3>8. ポリシーの変更とお問い合わせ</h3>
+<p>このポリシーを変更するときは、このページに新しい施行日とともに掲載します。お問い合わせ: <a href="mailto:gjvndtjs88@gmail.com">gjvndtjs88@gmail.com</a></p>
+</section>
+<section id="de">
+<h2>Deutsch</h2>
+<p>SafeDoc (die „App“) schwärzt sensible Stellen auf Fotos von Dokumenten wie Ausweis, Kontoauszug oder Bescheinigungen, fügt Wasserzeichen und Kopiennummer hinzu, exportiert PDF oder JPG, sperrt PDFs mit einem Passwort und bewahrt häufig verwendete Dokumente in einem geschützten Tresor auf. Die App hat keinen Server, kein Konto und keine Anmeldung und sendet die von Ihnen aufgenommenen oder ausgewählten Dokumente und Ihre Eingaben nicht vom Gerät.</p>
+<h3>1. Welche Daten die App auf dem Gerät speichert</h3>
+<ul>
+<li>Fotos und PDF-Dateien, die Sie aufnehmen oder auswählen, sowie die darauf gesetzten Schwärzungen, Wasserzeichen, Kopiennummern, Unterschriften und Stempel</li>
+<li>Verschlüsselte Dokumentkopien im Tresor mit Name, Art und Ablaufdatum</li>
+<li>Exportverlauf: Datum und Uhrzeit, der von Ihnen eingegebene Empfänger, Dateiname und Seitenzahl, Wasserzeichentext, Kopiennummer und ob die Datei passwortgeschützt ist</li>
+<li>App-Einstellungen: Sprache, Sperre für Bildschirmaufnahmen, Originalfotos nach Export löschen, temporäre Dateien nach 24 Stunden löschen, Fingerabdruck-Entsperrung</li>
+</ul>
+<p>Alles bleibt im privaten Speicher der App auf diesem Gerät (<code>/data/data/com.sikjeonbbang.safedoc/</code>). Es gibt kein Konto und keine Cloud-Synchronisierung; die App ist von der Android-Sicherung (Cloud-Backup und Geräteübertragung) ausgeschlossen.</p>
+<p>Dokumente im Tresor werden auf dem Gerät mit AES-GCM verschlüsselt. Der Schlüssel wird mit einem aus Ihrer PIN abgeleiteten Schlüssel umhüllt und, wenn die Fingerabdruck-Entsperrung aktiv ist, zusätzlich mit einem biometrischen Schlüssel im Android Keystore umhüllt. Ohne PIN lassen sich die Tresordateien auch dann nicht öffnen, wenn sie vom Gerät kopiert werden.</p>
+<h3>2. Welche Daten das Gerät verlassen</h3>
+<ul>
+<li>Fotos, PDFs, geschwärzte Bereiche, Unterschriften, Stempel und Tresordokumente werden niemals hochgeladen. Es werden keine Analyse- oder Absturzberichts-SDKs verwendet.</li>
+<li>Die Texterkennung (OCR) läuft auf dem Gerät mit den in der App enthaltenen Google-ML-Kit-Modellen; Fotos und Erkennungsergebnisse werden nicht an Google-Server gesendet.</li>
+<li>Eine PDF- oder JPG-Datei verlässt das Gerät nur, wenn Sie auf Speichern oder Teilen tippen und eine App (E-Mail, Messenger, Cloud) auswählen. Exportierte PDF-Seiten werden samt geschwärzter Bereiche zu Bildern abgeflacht, sodass sich die verdeckten Stellen aus der exportierten Datei nicht wiederherstellen lassen.</li>
+<li>Netzwerk wird nur für Google AdMob genutzt. AdMob kann zur Anzeige von Werbung eine Werbe-ID des Geräts, den aus der IP-Adresse abgeleiteten ungefähren Standort und Werbeinteraktionen verarbeiten (Googles Datenschutzerklärung gilt).</li>
+</ul>
+<h3>3. Werbung</h3>
+<p>Am unteren Rand der Start-, Tresor- und Verlaufsansicht erscheint ein Banner; direkt nach einem PDF- oder JPG-Export erscheint höchstens einmal alle zwei Minuten eine Vollbildanzeige. Die Ansichten zum Schwärzen und Bearbeiten sind werbefrei. Es gibt keine belohnten Anzeigen und keine In-App-Käufe; alle Funktionen sind kostenlos.</p>
+<h3>4. Berechtigungen</h3>
+<ul>
+<li>Kamera: zum Öffnen der Kamera-App des Geräts beim Fotografieren von Dokumenten. Das Foto wird im temporären Speicher der App abgelegt.</li>
+<li>Foto- und Dokumentauswahl: über die System-Dokumentauswahl; die App frägt keine Speicherberechtigung ab.</li>
+<li>Benachrichtigungen: nur für lokale Hinweise auf Ablaufdaten von Tresordokumenten (30 Tage vorher und am Tag selbst).</li>
+<li>Biometrie: nur als optionale zweite Möglichkeit zum Entsperren des Tresors. Primär wird mit PIN entsperrt.</li>
+<li>Internet und Netzwerkstatus: nur für Werbung.</li>
+<li>Geräteneustart: nur um die tägliche Ablaufprüfung und die Reinigung temporärer Dateien nach einem Neustart neu zu planen.</li>
+</ul>
+<h3>5. Aufbewahrung und Löschung</h3>
+<ul>
+<li>Temporäre Dateien aus Kamera und Bearbeitung liegen im App-Cache und werden mit der Standardeinstellung (automatisches Löschen an) nach 24 Stunden gelöscht.</li>
+<li>Wenn Sie „Originalfotos nach Export löschen“ aktivieren, werden mit der App-Kamera aufgenommene Fotos direkt nach dem Export aus der Galerie entfernt (standardmäßig aus).</li>
+<li>Tresordokumente und Exportverlauf lassen sich in der App löschen. Beim Deinstallieren werden alle Daten auf dem Gerät einschließlich des Tresors entfernt.</li>
+<li>Von Ihnen gespeicherte oder geteilte PDF-/JPG-Dateien verwalten Sie selbst; für sie gilt die Löschrichtlinie der App oder des Dienstes, an den Sie sie gesendet haben.</li>
+</ul>
+<h3>6. Kinder</h3>
+<p>Die App richtet sich nicht an Kinder unter 13 Jahren und erhebt wissentlich keine Daten von Kindern.</p>
+<h3>7. Hinweis</h3>
+<p>Die App ist ein Werkzeug zur Vorbereitung von Dokumenten. Sie garantiert weder, dass eine Stelle Ihre Einreichung annimmt, noch dass geschwärzte Inhalte auf keinen Fall erkennbar sind. Prüfen Sie vor dem Export in der Vorschau Schwärzungen und Wasserzeichen.</p>
+<h3>8. Änderungen und Kontakt</h3>
+<p>Änderungen dieser Richtlinie werden mit neuem Geltungsdatum auf dieser Seite veröffentlicht. Kontakt: <a href="mailto:gjvndtjs88@gmail.com">gjvndtjs88@gmail.com</a></p>
+</section>
+<section id="fr">
+<h2>Français</h2>
+<p>SafeDoc (l’« application ») masque les parties sensibles des photos de documents comme la carte d’identité, le RIB ou les attestations, ajoute un filigrane et un numéro de copie, exporte en PDF ou JPG, verrouille les PDF par mot de passe et range les documents fréquents dans un coffre protégé. L’application n’a ni serveur, ni compte, ni connexion, et n’envoie pas hors de l’appareil les documents que vous photographiez ou choisissez, ni ce que vous saisissez.</p>
+<h3>1. Ce que l’application stocke sur l’appareil</h3>
+<ul>
+<li>Photos et fichiers PDF que vous prenez ou choisissez, et les zones masquées, le filigrane, le numéro de copie, la signature et le tampon que vous y placez</li>
+<li>Copies de documents chiffrées conservées dans le coffre, avec leur nom, type et date d’expiration</li>
+<li>Historique des exports : date et heure, destinataire saisi, nom du fichier et nombre de pages, texte du filigrane, numéro de copie et présence d’un mot de passe</li>
+<li>Réglages : langue, blocage des captures d’écran, suppression des photos d’origine après export, suppression des fichiers temporaires après 24 heures, déverrouillage par empreinte</li>
+</ul>
+<p>Tout reste dans le stockage privé de l’application sur cet appareil (<code>/data/data/com.sikjeonbbang.safedoc/</code>). Il n’y a ni compte ni synchronisation cloud, et l’application est exclue de la sauvegarde Android (sauvegarde cloud et transfert d’appareil).</p>
+<p>Les documents du coffre sont chiffrés sur l’appareil avec AES-GCM. La clé est enveloppée par une clé dérivée de votre code PIN et, si le déverrouillage par empreinte est activé, enveloppée à nouveau par une clé biométrique du Android Keystore. Sans le PIN, les fichiers du coffre ne peuvent pas être ouverts même s’ils sont copiés hors de l’appareil.</p>
+<h3>2. Ce qui quitte l’appareil</h3>
+<ul>
+<li>Les photos, PDF, zones masquées, signatures, tampons et documents du coffre ne sont jamais envoyés. Aucun outil d’analyse ou de rapport de plantage n’est utilisé.</li>
+<li>La reconnaissance de texte (OCR) s’exécute sur l’appareil avec les modèles Google ML Kit intégrés à l’application ; les photos et résultats ne sont pas envoyés aux serveurs Google.</li>
+<li>Un PDF ou un JPG ne quitte l’appareil que lorsque vous touchez Enregistrer ou Partager et choisissez une application (courriel, messagerie, cloud). Les pages exportées sont aplaties en images, zones masquées comprises : les parties cachées ne peuvent pas être restaurées depuis le fichier exporté.</li>
+<li>Seule Google AdMob utilise le réseau. AdMob peut traiter un identifiant publicitaire de l’appareil, la localisation approximative déduite de l’adresse IP et les interactions avec les annonces pour diffuser des publicités (la politique de confidentialité de Google s’applique).</li>
+</ul>
+<h3>3. Publicités</h3>
+<p>Une bannière apparaît en bas des écrans Accueil, Coffre et Historique, et une publicité plein écran apparaît juste après un export PDF ou JPG, au plus une fois toutes les deux minutes. Les écrans de masquage et d’édition ne contiennent aucune publicité. Il n’y a ni publicité avec récompense ni achat intégré ; toutes les fonctions sont gratuites.</p>
+<h3>4. Autorisations</h3>
+<ul>
+<li>Appareil photo : pour ouvrir l’application appareil photo de l’appareil lors de la prise de vue d’un document. La photo est enregistrée dans le stockage temporaire de l’application.</li>
+<li>Choix de photos et documents : via le sélecteur de documents du système ; l’application ne demande pas d’autorisation de stockage.</li>
+<li>Notifications : uniquement pour les rappels locaux des dates d’expiration des documents du coffre (30 jours avant et le jour même).</li>
+<li>Biométrie : uniquement comme moyen facultatif de déverrouillage du coffre. Le déverrouillage principal est le PIN.</li>
+<li>Internet et état du réseau : uniquement pour afficher les publicités.</li>
+<li>Démarrage de l’appareil : uniquement pour replanifier après un redémarrage la vérification des dates d’expiration et le nettoyage des fichiers temporaires.</li>
+</ul>
+<h3>5. Conservation et suppression</h3>
+<ul>
+<li>Les fichiers temporaires de l’appareil photo et de l’édition sont dans le cache de l’application et sont supprimés au bout de 24 heures avec le réglage par défaut (suppression automatique activée).</li>
+<li>Si vous activez « Supprimer les photos d’origine après export », les photos prises avec l’appareil photo de l’application sont retirées de la galerie juste après l’export (désactivé par défaut).</li>
+<li>Les documents du coffre et l’historique peuvent être supprimés dans l’application. La désinstallation supprime toutes les données de l’appareil, coffre compris.</li>
+<li>Les fichiers PDF et JPG que vous enregistrez ou partagez sont sous votre gestion et suivent la politique de suppression de l’application ou du service destinataire.</li>
+</ul>
+<h3>6. Enfants</h3>
+<p>L’application ne s’adresse pas aux enfants de moins de 13 ans et ne collecte pas sciemment de données les concernant.</p>
+<h3>7. À savoir</h3>
+<p>L’application est un outil d’aide à la préparation de documents. Elle ne garantit ni l’acceptation de votre dossier par l’organisme destinataire, ni qu’une partie masquée ne puisse jamais être révélée d’une quelconque manière. Vérifiez les zones masquées et le filigrane dans l’aperçu avant l’export.</p>
+<h3>8. Modifications et contact</h3>
+<p>En cas de modification, la nouvelle date d’entrée en vigueur sera publiée sur cette page. Contact : <a href="mailto:gjvndtjs88@gmail.com">gjvndtjs88@gmail.com</a></p>
+</section>
+<section id="zh-TW">
+<h2>繁體中文</h2>
+<p>證件安心（以下稱「本應用程式」）可遮蓋身分證、存摺影本、證明文件等相片中的敏感資料，加上浮水印與副本編號後匯出 PDF 或 JPG，為 PDF 加上密碼，並將常用文件收進加密保管箱。本應用程式沒有伺服器、沒有帳號、不需登入，也不會把您拍攝或選擇的文件及輸入的內容送出裝置。</p>
+<h3>1. 應用程式在裝置內儲存的資料</h3>
+<ul>
+<li>您拍攝或選擇的相片、PDF 檔案，以及在其上標記的遮蓋範圍、浮水印、副本編號、簽名與印章</li>
+<li>保管箱內的文件影本（已加密）及其名稱、類型、到期日</li>
+<li>匯出紀錄：日期時間、您輸入的接收對象（提交單位）、檔名與頁數、浮水印文字、副本編號、是否設有密碼</li>
+<li>應用程式設定：語言、畫面擷取封鎖、匯出後刪除原始相片、24 小時後刪除暫存檔、指紋解鎖</li>
+</ul>
+<p>這些資料只儲存在本裝置的應用程式專用空間（<code>/data/data/com.sikjeonbbang.safedoc/</code>）。沒有帳號或雲端同步，也不列入 Android 備份（雲端備份與裝置移轉）。</p>
+<p>保管箱內的文件會在裝置內以 AES-GCM 加密。加密金鑰會再由您設定的 PIN 衍生的金鑰包覆保存；開啟指紋解鎖時，還會以 Android Keystore 的生物辨識金鑰再包覆一次。不知道 PIN，即使取得保管箱檔案也無法開啟。</p>
+<h3>2. 會離開裝置的資料</h3>
+<ul>
+<li>您拍攝或選擇的相片、PDF、遮蓋內容、簽名與印章、保管箱文件都不會上傳。本應用程式也不使用分析工具或錯誤回報工具。</li>
+<li>文字辨識（OCR）使用內建於應用程式的 Google ML Kit 離線模型在裝置內處理，不會把相片或辨識結果送到 Google 伺服器。</li>
+<li>PDF 與 JPG 只有在您按下儲存或分享並選擇要傳送的應用程式（郵件、通訊軟體、雲端）時才會離開裝置。匯出的 PDF 會將頁面（含遮蓋範圍）平面化為圖片，因此無法從匯出檔還原被遮蓋的部分。</li>
+<li>使用網路的只有 Google AdMob 廣告。AdMob 為提供廣告，可能會處理裝置廣告 ID、依 IP 位址推估的大致位置及廣告互動資訊（適用 Google 隱私權政策）。</li>
+</ul>
+<h3>3. 廣告</h3>
+<p>首頁、我的文件保險箱與提交紀錄畫面下方會顯示橫幅廣告，PDF 或 JPG 匯出完成後會顯示一次全螢幕廣告，最多每兩分鐘一次。遮蓋與編輯畫面沒有廣告。沒有獎勵廣告，也沒有應用程式內購買，所有功能皆免費。</p>
+<h3>4. 權限</h3>
+<ul>
+<li>相機：拍攝文件時用來開啟裝置的相機應用程式。拍攝的相片會儲存在應用程式的暫存空間。</li>
+<li>相片與文件選擇：使用系統文件選擇器，本應用程式不會另外要求儲存空間權限。</li>
+<li>通知：僅用於提醒保管箱文件的到期日（前 30 天與當天）的本機通知。</li>
+<li>生物辨識：僅作為保險箱解鎖的輔助方式（指紋等）。主要解鎖方式是 PIN。</li>
+<li>網際網路與網路狀態：僅用於顯示廣告。</li>
+<li>開機完成：僅用於重新開機後重新排定到期日檢查與暫存檔清除。</li>
+</ul>
+<h3>5. 保存與刪除</h3>
+<ul>
+<li>相機拍攝與編輯產生的暫存檔放在應用程式快取空間，預設設定（自動刪除開啟）下會在 24 小時後刪除。</li>
+<li>在設定中開啟「匯出後刪除原始相片」時，本應用程式相機拍攝的相片會在匯出後立即從裝置相簿刪除（預設關閉）。</li>
+<li>保管箱文件與提交紀錄可在應用程式內刪除。移除應用程式後，裝置內的所有資料（含保管箱）會一併刪除。</li>
+<li>您儲存或分享的 PDF、JPG 檔案由您自行管理，並依接收應用程式或服務的刪除政策處理。</li>
+</ul>
+<h3>6. 兒童個人資料</h3>
+<p>本應用程式並非針對 13 歲以下兒童，不會刻意收集兒童的個人資料。</p>
+<h3>7. 請注意</h3>
+<p>本應用程式是協助準備文件的工具，不保證接收單位會接受您的提交，也不保證被遮蓋的內容不會以任何方式被看出。匯出前請先在預覽中確認遮蓋範圍與浮水印。</p>
+<h3>8. 政策變更與聯絡方式</h3>
+<p>本政策變更時，會在本頁公布新的生效日期。聯絡方式：<a href="mailto:gjvndtjs88@gmail.com">gjvndtjs88@gmail.com</a></p>
+</section>
+
+  </article>
+  <a class="backlink" href="/safedoc/">← 서류안심 소개로</a>
+</main>
+<footer class="site-foot">
+  <div class="shell">
+    <div class="foot-top">
+      <div class="foot-brand"><span class="mark">식</span><strong>식전빵 · Sikjeonbbang Apps</strong></div>
+      <div class="foot-cols">
+        <div><h4>앱</h4><ul>
+        <li><a href="/baroquote/">바로견적</a></li>
+        <li><a href="/closingcalc/">잔금정산</a></li>
+        <li><a href="/directcontract/">직거래 계약서</a></li>
+        <li><a href="/moodticker/">MoodTicker</a></li>
+        <li><a href="/purine/">퓨린·옥살산 신호등</a></li>
+        <li><a href="/jobreport/">작업확인</a></li>
+        <li><a href="/fodmap/">저포드맵 신호등</a></li>
+        <li><a href="/safedoc/">서류안심</a></li>
+        </ul></div>
+        <div><h4>개인정보처리방침</h4><ul>
+        <li><a href="/baroquote/privacy.html">바로견적</a></li>
+        <li><a href="/closingcalc/privacy.html">잔금정산</a></li>
+        <li><a href="/directcontract/privacy.html">직거래 계약서</a></li>
+        <li><a href="/moodticker/privacy.html">MoodTicker</a></li>
+        <li><a href="/purine/privacy.html">퓨린·옥살산 신호등</a></li>
+        <li><a href="/jobreport/privacy.html">작업확인</a></li>
+        <li><a href="/fodmap/privacy.html">저포드맵 신호등</a></li>
+        <li><a href="/safedoc/privacy.html">서류안심</a></li>
+        </ul></div>
+        <div><h4>문의</h4><ul>
+          <li><a href="mailto:gjvndtjs88@gmail.com">gjvndtjs88@gmail.com</a></li>
+          <li><a href="/app-ads.txt">app-ads.txt</a></li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <span>© 2026 Sikjeonbbang. All rights reserved.</span>
+      <span>모든 앱은 자체 서버 없이 기기 안에서 동작합니다.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

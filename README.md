@@ -1,9 +1,9 @@
 # 식전빵 (Sikjeonbbang Apps) — 공식 사이트
 
-생활 도구 안드로이드 앱 일곱 가지의 공식 사이트입니다. 모든 앱은 자체 서버 없이 기기 안에서 동작합니다.
+생활 도구 안드로이드 앱 여덟 가지의 공식 사이트입니다. 모든 앱은 자체 서버 없이 기기 안에서 동작합니다.
 
 - 사이트: https://sikjeonbbang.github.io/
-- 앱 소개: `/baroquote/` · `/closingcalc/` · `/directcontract/` · `/moodticker/` · `/purine/` · `/jobreport/` · `/fodmap/`
+- 앱 소개: `/baroquote/` · `/closingcalc/` · `/directcontract/` · `/moodticker/` · `/purine/` · `/jobreport/` · `/fodmap/` · `/safedoc/`
 - 개인정보처리방침: 같은 주소의 `/privacy.html`
 - `app-ads.txt`: Google AdMob 게시자 확인용
 
@@ -11,7 +11,7 @@
 
 | 파일 | 설명 |
 |---|---|
-| `index.html` | 공식 포트폴리오 메인 (1~7호 카드, 8·9호 자리) |
+| `index.html` | 공식 포트폴리오 메인 (1~8호 카드, 9호 자리) |
 | `{앱}/index.html` | 앱 소개 페이지 |
 | `{앱}/privacy.html` | 앱별 개인정보처리방침 |
 | `app-ads.txt` | `google.com, pub-3854025130500743, DIRECT, f08c47fec0942fa0` |
