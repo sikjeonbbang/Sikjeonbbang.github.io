@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>택시장부 개인정보처리방침 — 식전빵</title>
+<meta name="description" content="택시장부 개인정보처리방침 — 개인택시 기사님이 수입·연료·지출·근무 시간을 폰에서 기록하는 장부 앱. 기록은 기기 안에만 저장됩니다.">
+<link rel="canonical" href="https://sikjeonbbang.github.io/taxijangbu/privacy.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="식전빵 (Sikjeonbbang)">
+<meta property="og:title" content="택시장부 개인정보처리방침 — 식전빵">
+<meta property="og:description" content="택시장부 개인정보처리방침 — 장부 기록은 기기 안에만 저장되고, 광고(Google AdMob)만 기기 정보를 처리합니다.">
+<meta property="og:url" content="https://sikjeonbbang.github.io/taxijangbu/privacy.html">
+<meta name="theme-color" content="#FBF8F4">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="shell top-in">
+    <a class="brand" href="/">
+      <span class="mark">식</span>
+      <span class="brand-text"><strong>식전빵</strong><span>Sikjeonbbang Apps</span></span>
+    </a>
+    <nav>
+      <a href="/#apps">앱</a>
+      <a href="/#principles">원칙</a>
+      <a href="/#contact">문의</a>
+    </nav>
+  </div>
+</header>
+<main class="shell doc-wrap">
+  <nav class="crumb"><a href="/">식전빵</a><span>/</span><a href="/taxijangbu/">택시장부</a><span>/</span>개인정보처리방침</nav>
+  <article class="doc">
+<p class="brand">Taxi Ledger · 택시장부 · Privacy Policy</p>
+<h1>개인정보처리방침</h1>
+<p class="meta">시행일: 2026년 12월 20일 · 앱 이름: 택시장부 · 패키지: <code>kr.taxijangbu.app</code> · 개발자: BBM Works</p>
+
+<p>택시장부(이하 "앱")는 개인택시 기사님이 매일의 수입, 연료, 지출과 근무 시간을 폰에서 간편하게 기록하도록 돕는 장부 앱입니다.
+이 방침은 앱이 어떤 정보를 다루고, 어디에 저장하며, 이용자가 무엇을 선택할 수 있는지 알려 드립니다.</p>
+
+<h2>1. 핵심 요약</h2>
+<ul>
+  <li><strong>앱은 자체 서버를 운영하지 않습니다.</strong> 장부 내용은 이용자의 폰 안에만 저장됩니다.</li>
+  <li><strong>회원가입·로그인이 없습니다.</strong> 이름·전화번호·금액을 앱이 밖으로 보내지 않습니다.</li>
+  <li><strong>백업은 이용자가 고른 파일</strong> 또는(추후 업데이트 예정인) 이용자 본인의 구글 드라이브에만 저장됩니다.</li>
+  <li>앱에는 <strong>광고(Google AdMob)</strong>가 표시되며, 광고 제공을 위해 Google이 기기 정보·광고 ID를 처리할 수 있습니다.</li>
+  <li><strong>기기 로컬 AI 에이전트 연동은 기본값이 꺼짐(OFF)</strong>입니다. 이용자가 더보기 탭에서 허용 스위치를 켰을 때만 이 기기의 다른 앱이 하루 마감 초안을 열거나 장부 요약을 읽을 수 있고, 어느 경우에도 데이터를 기기 밖으로 보내지 않습니다.</li>
+  <li>통화기록·문자·연락처·위치·카메라·마이크·저장소 전체에 접근하는 권한을 요청하지 않습니다.</li>
+</ul>
+
+<h2>2. 앱이 기기에 저장하는 정보</h2>
+<p>아래 정보는 앱 내부 데이터베이스(SQLite)와 앱 설정에 저장되며, 앱이 직접 외부로 전송하지 않습니다.</p>
+<table>
+  <tr><th>항목</th><th>내용</th><th>목적</th></tr>
+  <tr><td>하루 기록</td><td>날짜·근무 여부·출근/퇴근 시각·휴게 시간·주행거리·영업거리·메모·분실물</td><td>하루 단위 운행 정리</td></tr>
+  <tr><td>수입 기록</td><td>날짜·수입 채널(카드·현금·카카오T 등)·금액·건수·메모</td><td>매출 합계·통계</td></tr>
+  <tr><td>연료 기록</td><td>날짜·시각·연료 종류(LPG·전기·휘발유·경유·하이브리드)·충전량/주유량·단가·금액·유가보조금·주행거리·가득 채움 여부</td><td>연비·유류비·유가보조금 한도 계산</td></tr>
+  <tr><td>지출 기록</td><td>날짜·지출 항목·금액·증빙 유형·메모, 고정비·정비 기록 연결</td><td>지출 합계·세금 준비</td></tr>
+  <tr><td>고정비·목표</td><td>고정비 이름·금액·결제일, 하루·주·월 목표</td><td>목표 달성률·자동 지출</td></tr>
+  <tr><td>차량·정비·소모품</td><td>연료 종류·연식·번호판·취득일·취득가·내용연수·현재 주행거리, 정비 기록, 소모품 교체 주기</td><td>감가상각·정비·교체 알림</td></tr>
+  <tr><td>달력·근무</td><td>정기 휴무(부제)·개인 휴무, 날짜 알림(D-day), 메모·분실물</td><td>달력 표시·알림</td></tr>
+  <tr><td>화면 설정</td><td>테마·글자 크기·알림 설정·유가보조금 월 한도·지출 원터치 칩·과세 유형, 기기 로컬 AI 에이전트 허용 여부(기본 꺼짐)</td><td>사용 편의·접근 통제</td></tr>
+</table>
+<p>달력 탭의 "폰 일정 보기"로 읽는 휴대폰 캘린더 일정은 화면에 보여 주는 데만 쓰고 앱에 저장하지 않습니다.
+(이용자가 캘린더 읽기 권한을 허용하고 그날의 일정을 열었을 때만 읽습니다.)</p>
+
+<h2>3. 백업·내보내기와 공유</h2>
+<h3>3-1. 파일 백업(현재 제공)</h3>
+<p>이용자가 "파일로 내보내기"를 누르면 앱이 만든 JSON 백업 파일을 이용자가 고른 위치(다운로드, 개인 드라이브 등)에 저장합니다.
+앱은 저장소 전체에 접근하지 않고, 이용자가 고른 파일 하나만 씁니다(Android 저장 접근 프레임워크).
+파일을 카카오톡·메일로 보내는 것도 이용자가 직접 선택할 때만 일어납니다.</p>
+
+<h3>3-2. 엑셀·PDF·이미지 내보내기</h3>
+<p>세무사용 엑셀(.xlsx), 월간 요약 PDF, 월간 정산 카드 이미지, 근무표 이미지를 이용자가 저장하거나 공유할 때만
+이용자가 고른 위치나 공유할 앱으로 전달됩니다. 공유용 임시 파일은 앱의 캐시 폴더에 만들어지고 공유용 FileProvider로만 열립니다.</p>
+
+<h3>3-3. 구글 드라이브 자동 백업(준비 중)</h3>
+<p>앱은 이용자 본인의 구글 드라이브 앱 전용 폴더(appDataFolder)에 백업하는 기능을 준비하고 있습니다.
+현재 버전은 구글 로그인 연결 전이므로 드라이브로 전송되는 데이터가 없습니다.
+연결 후에는 <code>drive.file</code>(앱이 만들거나 앱에서 연 파일만 접근)과 <code>drive.appdata</code>(앱 전용 폴더만 접근) 범위만 사용하며,
+자동 백업은 선택 사항이라 거절해도 앱 기능에 제한이 없습니다.</p>
+
+<h2>4. 광고(Google AdMob)</h2>
+<p>앱은 무료로 제공되며, 더보기(설정) 화면 맨 아래의 배너광고와 엑셀·PDF 내보내기 직전에 가끔 표시되는 전면광고로 운영됩니다.
+오늘·달력·통계·하루 마감 같은 작업 화면에는 배너 광고를 넣지 않습니다.</p>
+<p>광고는 Google AdMob SDK를 통해 표시됩니다. Google 및 광고 파트너는 광고 제공·측정을 위해 다음 정보를 처리할 수 있습니다.</p>
+<ul>
+  <li>광고 ID(Android Advertising ID), 기기 모델·운영체제 버전, 대략적인 지역(IP 기반)</li>
+  <li>광고 노출·클릭 등 앱 내 광고 상호작용 정보</li>
+</ul>
+<p>이 정보는 Google의 정책에 따라 처리됩니다.
+<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a> ·
+<a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google 광고 기술 안내</a></p>
+<p>이용자는 폰 설정의 <em>개인정보 보호 → 광고</em>에서 광고 ID를 재설정하거나 삭제할 수 있습니다.
+앱은 아동을 대상으로 하지 않으며, 아동의 개인정보를 알면서 수집하지 않습니다.</p>
+
+<h2>5. 기기 로컬 AI 에이전트 연동 (선택 · 기본 꺼짐)</h2>
+<p>택시장부는 이 기기에서 돌아가는 AI 에이전트·자동화 앱이 하루 마감 초안을 열거나 장부 요약을 읽을 수 있도록 선택 기능을 제공합니다.
+이 기능은 <strong>더보기 탭의 “AI 에이전트 연동 허용” 스위치가 켜져 있을 때만</strong> 동작하며, 기본값은 <strong>꺼짐</strong>입니다.
+스위치를 끄고 있으면 어떤 앱도 장부 내용을 쓰거나 읽을 수 없습니다.</p>
+<ul>
+  <li><strong>초안 열기</strong>: <code>taxijangbu://close/draft</code> 주소로 하루 마감 초안을 값이 채워진 채 열 수 있습니다. 수정·삭제 주소는 없습니다.</li>
+  <li><strong>읽기 요청</strong>: 읽기 전용 ContentProvider(<code>kr.taxijangbu.app.agent</code>)로 기간 요약, 하루·수입·연료·지출 기록, 차량·근무 정보를 돌려줍니다. 쓰기(insert/update/delete)는 막혀 있습니다.</li>
+  <li><strong>기기 밖 전송 없음</strong>: 허용한 경우에도 데이터는 이 기기 안의 다른 앱에만 전달되며, 앱이 서버나 외부로 보내지 않습니다.</li>
+  <li><strong>언제든 끌 수 있음</strong>: 스위치를 끄면 즉시 차단됩니다. 스위치 값은 백업 파일에도 포함되어 복원 시 그 값(없으면 꺼짐)이 됩니다.</li>
+  <li><strong>추가 권한 없음</strong>: 이 기능 때문에 새로 요청하는 Android 권한은 없습니다. 허용 여부는 운영체제 권한이 아니라 앱 안 설정 스위치로만 결정됩니다.</li>
+</ul>
+<p>허용 스위치를 켜 둔 동안에는 이 기기에 설치된 다른 앱이 위 장부 정보를 읽을 수 있으므로, 믿을 수 있는 앱을 쓰는 경우에만 켜 두세요.</p>
+
+<h2>6. 앱이 요청하는 권한</h2>
+<table>
+  <tr><th>권한</th><th>이유</th></tr>
+  <tr><td>인터넷(INTERNET), 네트워크 상태(ACCESS_NETWORK_STATE)</td><td>광고 표시에만 사용. 장부 데이터 전송 없음</td></tr>
+  <tr><td>알림 표시(POST_NOTIFICATIONS)</td><td>출근 알림·정기 휴무(부제) 예고·소모품/날짜 D-day 로컬 알림(이용자가 설정에서 켤 때만 요청)</td></tr>
+  <tr><td>캘린더 읽기(READ_CALENDAR)</td><td>달력 탭에서 “폰 일정 보기”를 눌렀을 때만 그날 일정을 읽기 전용으로 표시. 수정·저장하지 않음(거부해도 앱 동작에는 영향 없음)</td></tr>
+  <tr><td>광고 ID(AD_ID) 및 광고 서비스 관련 권한(ACCESS_ADSERVICES_*)</td><td>Google AdMob SDK가 광고 제공·측정에 사용</td></tr>
+  <tr><td>깨어 있음 유지(WAKE_LOCK), 포그라운드 서비스(FOREGROUND_SERVICE)</td><td>알림 표시와 AdMob SDK 작동에 사용</td></tr>
+</table>
+<p><strong>요청하지 않는 권한:</strong> 통화기록, 문자 읽기·보내기, 연락처, 저장소 전체 접근, 위치, 카메라, 마이크, 알림 접근(다른 앱의 알림 읽기).</p>
+
+<h2>7. 보관 기간과 파기</h2>
+<ul>
+  <li>장부 데이터는 이용자가 앱에서 삭제하거나 앱을 삭제할 때까지 폰에 남습니다.</li>
+  <li>앱을 삭제하면 앱 내부 데이터베이스와 설정이 함께 삭제됩니다.</li>
+  <li>이용자가 만든 백업 파일·내보낸 파일·공유한 이미지는 이용자가 저장하거나 보낸 위치에 남으므로, 필요하면 직접 삭제해야 합니다.</li>
+  <li>앱은 서버를 운영하지 않으므로 앱이 보관하는 사본이 따로 없습니다.</li>
+</ul>
+
+<h2>8. 제3자 제공·처리 위탁·국외 이전</h2>
+<p>앱은 장부 데이터를 제3자에게 판매하거나 제공하지 않습니다. 다만 광고 표시를 위해 Google LLC(미국)가 광고 관련 기기 정보를 처리할 수 있으며,
+이용자가 직접 백업·내보낸 파일을 카카오톡·메일·드라이브로 보낼 때는 해당 서비스의 정책이 적용됩니다.</p>
+
+<h2>9. 이용자의 선택과 권리</h2>
+<ul>
+  <li>광고 ID 재설정·삭제: 폰 설정 → 개인정보 보호 → 광고</li>
+  <li>출근·정기 휴무 예고·D-day 알림 끄기: 앱 → 더보기 → 알림</li>
+  <li>기기 로컬 AI 에이전트 허용 끄기(기본 꺼짐): 앱 → 더보기 → AI 에이전트 연동 허용 스위치</li>
+  <li>모든 데이터 삭제: 앱 삭제 또는 폰 설정 → 앱 → 택시장부 → 저장공간 → 데이터 삭제</li>
+  <li>백업·이동: 더보기 → 백업 파일에서 파일로 내보내기/불러오기</li>
+  <li>캘린더 읽기 권한 철회: 폰 설정 → 앱 → 택시장부 → 권한</li>
+</ul>
+
+<h2>10. 아동의 개인정보</h2>
+<p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+
+<h2>11. 방침의 변경</h2>
+<p>기능이 추가되어 처리하는 정보가 바뀌면 이 페이지를 갱신하고 시행일을 함께 표시합니다. 중요한 변경은 앱 업데이트 설명에 함께 알립니다.</p>
+
+<h2>12. 문의</h2>
+<p>개발자: BBM Works · 개인정보 처리에 관한 문의: <a href="mailto:gjvndtjs88@gmail.com">gjvndtjs88@gmail.com</a></p>
+  </article>
+</main>
+<footer class="site-foot">
+  <div class="shell">
+    <div class="foot-top">
+      <div class="foot-brand"><span class="mark">식</span><strong>식전빵 · Sikjeonbbang Apps</strong></div>
+      <div class="foot-cols">
+        <div><h4>앱</h4><ul>
+        <li><a href="/baroquote/">바로견적</a></li>
+        <li><a href="/closingcalc/">잔금정산</a></li>
+        <li><a href="/directcontract/">직거래 계약서</a></li>
+        <li><a href="/moodticker/">MoodTicker</a></li>
+        <li><a href="/purine/">퓨린·옥살산 신호등</a></li>
+        <li><a href="/jobreport/">작업확인</a></li>
+        <li><a href="/fodmap/">저포드맵 신호등</a></li>
+        <li><a href="/safedoc/">서류안심</a></li>
+        <li><a href="/voicememo/">깜빡메모</a></li>
+        <li><a href="/fieldledger/">차주장부</a></li>
+        <li><a href="/taxijangbu/">택시장부</a></li>
+        </ul></div>
+        <div><h4>개인정보처리방침</h4><ul>
+        <li><a href="/baroquote/privacy.html">바로견적</a></li>
+        <li><a href="/closingcalc/privacy.html">잔금정산</a></li>
+        <li><a href="/directcontract/privacy.html">직거래 계약서</a></li>
+        <li><a href="/moodticker/privacy.html">MoodTicker</a></li>
+        <li><a href="/purine/privacy.html">퓨린·옥살산 신호등</a></li>
+        <li><a href="/jobreport/privacy.html">작업확인</a></li>
+        <li><a href="/fodmap/privacy.html">저포드맵 신호등</a></li>
+        <li><a href="/safedoc/privacy.html">서류안심</a></li>
+        <li><a href="/voicememo/privacy.html">깜빡메모</a></li>
+        <li><a href="/fieldledger/privacy.html">차주장부</a></li>
+        <li><a href="/taxijangbu/privacy.html">택시장부</a></li>
+        </ul></div>
+        <div><h4>문의</h4><ul>
+          <li><a href="mailto:gjvndtjs88@gmail.com">gjvndtjs88@gmail.com</a></li>
+          <li><a href="/app-ads.txt">app-ads.txt</a></li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <span>© 2026 Sikjeonbbang. All rights reserved.</span>
+      <span>모든 앱은 자체 서버 없이 기기 안에서 동작합니다.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
