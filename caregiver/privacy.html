@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>간병수첩 개인정보처리방침</title>
+<meta name="description" content="간병수첩 개인정보처리방침 — 모든 기록은 폰 안에만 저장하고, 자체 서버가 없습니다.">
+<style>
+  :root { --navy:#172B4D; --teal:#0E8C7E; --bg:#F2F5F8; --line:#E0E7EF; --ink:#101B2B; --muted:#5C6B7E; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "Malgun Gothic", "Noto Sans KR", sans-serif; line-height: 1.75; color: var(--ink); background: var(--bg); margin: 0; padding: 0 0 60px; }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 28px 18px 0; }
+  .top { background: linear-gradient(135deg,#10203A,#1C3E63); color: #fff; border-radius: 24px; padding: 26px 24px; margin-bottom: 22px; }
+  .top h1 { font-size: 27px; margin: 0 0 6px; letter-spacing: -0.5px; }
+  .top p { margin: 4px 0 0; color: #B6C8DD; font-size: 14px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 22px 22px 8px; }
+  h2 { font-size: 19px; margin: 28px 0 8px; color: var(--navy); border-left: 4px solid var(--teal); padding-left: 10px; }
+  h3 { font-size: 16px; margin: 18px 0 6px; color: var(--navy); }
+  p, li { font-size: 15px; }
+  ul { padding-left: 20px; }
+  table { border-collapse: collapse; width: 100%; margin: 10px 0 14px; font-size: 14px; }
+  th, td { border: 1px solid var(--line); padding: 9px 10px; text-align: left; vertical-align: top; }
+  th { background: #E1E9F5; color: var(--navy); }
+  code { background: #EDF2F7; padding: 1px 5px; border-radius: 5px; font-size: 13px; }
+  a { color: var(--teal); }
+  .meta { color: var(--muted); font-size: 13px; }
+  .pill { display: inline-block; background: #D5F1EC; color: #053B34; font-weight: 700; font-size: 12px; padding: 3px 10px; border-radius: 999px; }
+  .foot { margin-top: 22px; text-align: center; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <span class="pill">BBM Works</span>
+    <h1>간병수첩 개인정보처리방침</h1>
+    <p>시행일 2026년 12월 21일 · 앱 이름: 간병수첩 · 패키지: <code>kr.ganbyeongsucheop.caregiver_app</code></p>
+  </div>
+  <div class="card">
+
+<p>간병수첩(이하 "앱")은 간병인님이 일한 날과 받을 돈, 서류를 폰 안에서만 관리하도록 돕는 앱입니다.
+이 방침은 앱이 어떤 정보를 다루고 어디에 저장하며 이용자가 무엇을 선택할 수 있는지 알려 드립니다.</p>
+
+<h2>1. 핵심 요약</h2>
+<ul>
+  <li><strong>앱은 자체 서버를 운영하지 않습니다.</strong> 모든 기록은 이용자의 폰 안에만 저장됩니다.</li>
+  <li><strong>회원가입·로그인이 없습니다.</strong> 개발자는 이용자의 기록을 받거나 볼 수 없습니다.</li>
+  <li>앱에는 <strong>광고(Google AdMob)</strong>가 표시되며, 광고 제공을 위해 Google이 기기 정보·<strong>광고 ID</strong>를 처리할 수 있습니다.</li>
+  <li>통화기록·문자·연락처 전체·위치·저장소 전체에 접근하는 권한을 요청하지 않습니다.</li>
+</ul>
+
+<h2>2. 앱이 기기에 저장하는 정보</h2>
+<p>아래 정보는 앱 내부 데이터베이스(SQLite)와 앱 설정에만 저장되고, 앱이 외부로 전송하지 않습니다.</p>
+<table>
+  <tr><th>항목</th><th>내용</th><th>목적</th></tr>
+  <tr><td>내 정보</td><td>이름·연락처·자격·계좌(넣은 경우)·서명 그림</td><td>서류 작성</td></tr>
+  <tr><td>일감</td><td>환자 호칭·병원·호실·보호자 이름과 전화, 간병 종류, 하루 금액, 시작일과 정산 규칙</td><td>일감 관리·받을 돈 계산</td></tr>
+  <tr><td>근무한 날</td><td>날짜·일함/쉼/반나절/대신 섬, 대신 선 사람 이름·전화·준 돈, 추가 수당, 메모</td><td>근무 기록·급여 계산</td></tr>
+  <tr><td>받은 돈</td><td>날짜·금액·받은 방법·미리 받은 돈 여부·영수증 번호·메모</td><td>받을 돈 계산·영수증</td></tr>
+  <tr><td>낸 돈</td><td>소개처 이름·종류·요금, 낸 돈 날짜·금액·항목·메모</td><td>협회비·수수료 장부</td></tr>
+  <tr><td>미리 계산</td><td>저장해 둔 계산 조건</td><td>다음에 다시 계산</td></tr>
+  <tr><td>화면 설정</td><td>글자 크기·어둡게·잠금 방식·알림 시각·문자 문구</td><td>사용 편의·접근 통제</td></tr>
+</table>
+<p>건강 상태나 병명은 묻지 않습니다.</p>
+
+<h2>3. 밖으로 나가는 경우</h2>
+<ul>
+  <li><strong>이용자가 누른 보내기·저장</strong>: 서류 PDF, 엑셀(.xlsx), 백업 파일(<code>.gbk</code>)을 이용자가 고른 위치에 저장하거나 공유할 때만 나갑니다.</li>
+  <li><strong>입금 부탁 문자</strong>: 문자앱을 문구와 받는 번호로 채워 <em>열기만</em> 하고, 실제 발송은 이용자가 문자앱에서 누릅니다.</li>
+  <li><strong>광고</strong>: 아래 4절의 Google AdMob 광고만 인터넷을 씁니다.</li>
+</ul>
+<p>이 밖에는 어떤 기록도 앱 밖으로 나가지 않습니다.</p>
+
+<h3>3-1. 백업 파일(.gbk)</h3>
+<p>이용자가 [기록 지키기(백업)]를 눌렀을 때만 앱이 만든 백업 파일을 이용자가 고른 위치나 공유할 앱으로 보냅니다.
+앱은 저장소 전체에 접근하지 않습니다. 되살리기 전 현재 기록은 앱 안에 따로 보관해 둡니다.</p>
+
+<h2>4. 광고(Google AdMob)와 광고 ID</h2>
+<p>앱은 무료로 제공되며, <strong>더보기(설정) 탭 맨 아래의 배너광고</strong>와 서류를 보낸 뒤 하루 한 번까지 표시되는 전면광고로 운영됩니다.
+홈·달력·받을 돈 같은 작업 화면에는 배너 광고를 넣지 않습니다.</p>
+<p>광고는 Google AdMob SDK를 통해 표시됩니다. Google 및 광고 파트너는 광고 제공·측정을 위해 다음 정보를 처리할 수 있습니다.</p>
+<ul>
+  <li><strong>광고 ID</strong>(Android Advertising ID), 기기 모델·운영체제 버전, 대략적인 지역(IP 기반)</li>
+  <li>광고 노출·클릭 등 앱 내 광고 상호작용 정보</li>
+</ul>
+<p>이 정보는 Google의 정책에 따라 처리됩니다.
+<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a> ·
+<a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google 광고 기술 안내</a></p>
+<p>이용자는 첫 실행 시 동의 창에서 맞춤 광고를 고를 수 있고, 더보기의 [광고 개인정보 설정]에서 언제든 바꿀 수 있습니다.
+폰 설정의 <em>개인정보 보호 → 광고</em>에서 광고 ID를 재설정하거나 삭제할 수도 있습니다.
+간병수첩의 기록은 광고에 쓰지 않습니다.</p>
+
+<h2>5. 앱이 요청하는 권한</h2>
+<table>
+  <tr><th>권한</th><th>이유</th></tr>
+  <tr><td>인터넷(INTERNET), 네트워크 상태(ACCESS_NETWORK_STATE)</td><td>광고 표시에만 사용. 간병 기록 전송 없음</td></tr>
+  <tr><td>알림 표시(POST_NOTIFICATIONS)</td><td>하루 한 번 묶음 알림·일정 예고(이용자가 허용할 때만)</td></tr>
+  <tr><td>생체 인증(USE_BIOMETRIC)</td><td>잠금을 폰 잠금(지문·얼굴)으로 열 때만</td></tr>
+  <tr><td>부팅 완료(RECEIVE_BOOT_COMPLETED)</td><td>폰을 다시 켠 뒤 잡아 둔 알림 되살리기</td></tr>
+  <tr><td>광고 ID(AD_ID) 등 Google AdMob SDK 권한</td><td>Google AdMob 광고 제공·측정</td></tr>
+</table>
+<p><strong>요청하지 않는 권한:</strong> 통화기록, 문자 읽기·보내기, 연락처 전체 읽기, 위치, 저장소 전체 접근(READ/WRITE_EXTERNAL_STORAGE), 정확한 알람(SCHEDULE_EXACT_ALARM/USE_EXACT_ALARM), 카메라, 마이크.
+[연락처에서 고르기]를 누를 때는 폰이 여는 창에서 고른 번호 하나만 받고, 연락처 전체를 읽는 권한은 쓰지 않습니다.</p>
+
+<h2>6. 보관 기간과 지우기</h2>
+<ul>
+  <li>기록은 이용자가 지우거나 앱을 삭제할 때까지 이 폰 안에 있습니다.</li>
+  <li>지운 일감·받은 돈·낸 돈·계산은 <strong>휴지통에 30일</strong> 있다가 저절로 지워집니다.</li>
+  <li>[내 기록 모두 지우기]를 누르면 이 폰의 기록과 설정이 바로 모두 지워집니다(두 번 확인).</li>
+  <li>앱을 삭제해도 기록은 사라집니다. 필요하면 미리 [기록 지키기]로 백업 파일을 남겨 두세요.</li>
+  <li>이용자가 저장·공유한 백업·PDF·엑셀 파일은 이용자가 고른 위치에 남으므로 직접 지워야 합니다.</li>
+  <li>앱은 서버를 운영하지 않으므로 앱이 보관하는 사본이 따로 없습니다.</li>
+</ul>
+
+<h2>7. 제3자 제공·처리 위탁·국외 이전</h2>
+<p>앱은 간병 기록을 제3자에게 판매하거나 제공하지 않습니다. 다만 광고 표시를 위해 Google LLC(미국)가 광고 관련 기기 정보·광고 ID를 처리할 수 있으며,
+이용자가 직접 보낸 파일을 카카오톡·메일·드라이브 등으로 보낼 때는 해당 서비스의 정책이 적용됩니다.</p>
+
+<h2>8. 이용자의 선택과 권리</h2>
+<ul>
+  <li>광고 ID 재설정·삭제: 폰 설정 → 개인정보 보호 → 광고</li>
+  <li>맞춤 광고 설정: 앱 → 더보기 → 광고 개인정보 설정</li>
+  <li>알림 시각·끄기: 앱 → 더보기 → 알림 시각 / 폰 설정 → 앱 → 간병수첩 → 알림</li>
+  <li>잠금 바꾸기: 앱 → 더보기 → 잠금</li>
+  <li>모든 데이터 삭제: 앱 → 더보기 → 내 기록 모두 지우기, 또는 앱 삭제</li>
+  <li>백업·이동: 앱 → 더보기 → 기록 지키기(백업)·되살리기</li>
+</ul>
+
+<h2>9. 아동의 개인정보</h2>
+<p>간병수첩은 어린이를 위한 앱이 아니며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+
+<h2>10. 방침의 변경</h2>
+<p>이 방침이 바뀌면 이 페이지를 갱신하고 시행일을 함께 표시합니다. 중요한 변경은 앱 업데이트 때 앱 안 화면에서도 알려 드립니다.</p>
+
+<h2>11. 문의</h2>
+<p>개발자: <strong>BBM Works</strong> · 개인정보 처리에 관한 문의: <a href="mailto:gjvndtjs88@gmail.com">gjvndtjs88@gmail.com</a></p>
+
+  </div>
+  <div class="foot">© 2026 BBM Works · <a href="/caregiver/">간병수첩 안내</a></div>
+</div>
+</body>
+</html>
